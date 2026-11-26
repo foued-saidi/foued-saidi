@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/foued-saidi">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Cybersecurity+%7C+AI+%7C+Embedded+Systems;Securing+the+edge+with+intelligent+systems;Building+AI-powered+SOC+tools" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Cybersecurity+%7C+AI+%7C+Embedded+Systems;Securing+the+edge+with+intelligent+systems" alt="Typing SVG" />
   </a>
 </p>
 
@@ -31,23 +31,30 @@
 
 <hr>
 
-## 🛠️ Languages and Tools
+## 🛠️ Tech Stack
 
-**🛡️ Cybersecurity**
-
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,kali" />
-
-**🤖 AI / ML**
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,huggingface" />
-
-**🔌 Embedded & Low-level**
-
-<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi" />
-
-**🌐 Full-stack & Tooling**
-
-<img src="https://skillicons.dev/icons?i=react,springboot,postgres,mongodb,git,github" />
+<table>
+  <tr>
+    <td><b>🛡️ Cybersecurity</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,bash,docker,kali&theme=dark" /></td>
+    <td>Linux · Bash · Docker · Kali</td>
+  </tr>
+  <tr>
+    <td><b>🤖 AI / ML</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,pytorch,huggingface&theme=dark" /></td>
+    <td>Python · PyTorch · Hugging Face</td>
+  </tr>
+  <tr>
+    <td><b>🔌 Embedded & Low-level</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi&theme=dark" /></td>
+    <td>C · C++ · Arduino · Raspberry Pi</td>
+  </tr>
+  <tr>
+    <td><b>🌐 Full-stack & Tooling</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,spring,postgres,mongodb,git,github&theme=dark" /></td>
+    <td>React · Spring Boot · PostgreSQL · MongoDB · Git</td>
+  </tr>
+</table>
 
 
 <p align="center">
