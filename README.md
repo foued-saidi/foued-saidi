@@ -19,9 +19,6 @@
 - 🤖 Applying **machine learning & LLMs** to threat detection and log analysis
 - 🔌 Interested in **embedded & IoT security**: firmware, low-level systems, edge AI
 - 🚀 Building **SentinelNet**: AI-SOC platform (ML intrusion detection + LLM log analysis)
-- 💼 Intern @ **Tunisie Telecom**
-- 🌱 Learning: C/C++ for embedded, TypeScript, Spring Boot, German (A1)
-- 📫 Reach me: [foued.saidi@enis.tn](mailto:foued.saidi@enis.tn)
 
 <hr>
 
@@ -30,7 +27,6 @@
 <p>
   <a href="https://linkedin.com/in/foued-saidi"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:foued.saidi@enis.tn"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/foued-saidi"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <hr>
@@ -39,11 +35,11 @@
 
 **🛡️ Cybersecurity**
 
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,wireshark,kali" />
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,kali" />
 
 **🤖 AI / ML**
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,huggingface,fastapi" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,huggingface" />
 
 **🔌 Embedded & Low-level**
 
@@ -51,18 +47,8 @@
 
 **🌐 Full-stack & Tooling**
 
-<img src="https://skillicons.dev/icons?i=react,ts,nodejs,postgres,mongodb,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=react,springboot,postgres,mongodb,git,github" />
 
-<hr>
-
-## 📂 Featured Projects
-
-| Project | Description | Stack |
-| ------- | ----------- | ----- |
-| [**sentinets-ia-soc**](https://github.com/foued-saidi/sentinets-ia-soc) | AI-SOC platform: intrusion detection (XGBoost on NSL-KDD), local LLM log analysis, real-time alerts dashboard | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| [**cloud**](https://github.com/foued-saidi/cloud) | Cloud / data notebooks | ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-
-<hr>
 
 <p align="center">
   <i>"Secure by design, intelligent by default."</i>
