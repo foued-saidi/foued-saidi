@@ -49,11 +49,6 @@
     <td>C · C++ · Arduino · Raspberry Pi</td>
   </tr>
   <tr>
-    <td><b>🌐 Full-stack</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,spring,postgres,mongodb&theme=dark" /></td>
-    <td>React · Spring Boot · PostgreSQL · MongoDB</td>
-  </tr>
-  <tr>
     <td><b>⚙️ Tooling</b></td>
     <td><img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" /></td>
     <td>Git · GitHub · Docker</td>
