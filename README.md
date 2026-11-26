@@ -36,8 +36,8 @@
 <table>
   <tr>
     <td><b>🛡️ Cybersecurity</b></td>
-    <td><img src="https://skillicons.dev/icons?i=linux,bash,docker,kali&theme=dark" /></td>
-    <td>Linux · Bash · Docker · Kali</td>
+    <td><img src="https://skillicons.dev/icons?i=linux,bash,kali&theme=dark" /></td>
+    <td>Linux · Bash · Kali</td>
   </tr>
   <tr>
     <td><b>🤖 AI / ML</b></td>
@@ -50,9 +50,14 @@
     <td>C · C++ · Arduino · Raspberry Pi</td>
   </tr>
   <tr>
-    <td><b>🌐 Full-stack & Tooling</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,spring,postgres,mongodb,git,github&theme=dark" /></td>
-    <td>React · Spring Boot · PostgreSQL · MongoDB · Git</td>
+    <td><b>🌐 Full-stack</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,spring,postgres,mongodb&theme=dark" /></td>
+    <td>React · Spring Boot · PostgreSQL · MongoDB</td>
+  </tr>
+  <tr>
+    <td><b>⚙️ Tooling</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" /></td>
+    <td>Git · GitHub · Docker</td>
   </tr>
 </table>
 
