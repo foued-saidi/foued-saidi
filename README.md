@@ -18,7 +18,6 @@
 - 🛡️ Focus: **offensive & defensive security**, intrusion detection, SOC automation
 - 🤖 Applying **machine learning & LLMs** to threat detection and log analysis
 - 🔌 Interested in **embedded & IoT security**: firmware, low-level systems, edge AI
-- 🚀 Building **SentinelNet**: AI-SOC platform (ML intrusion detection + LLM log analysis)
 
 <hr>
 
@@ -61,7 +60,3 @@
   </tr>
 </table>
 
-
-<p align="center">
-  <i>"Secure by design, intelligent by default."</i>
-</p>
