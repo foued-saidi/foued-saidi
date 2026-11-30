@@ -3,7 +3,7 @@
 <hr>
 
 <h3 align="center">💻 Computer Engineering Student @ ENIS <br>
-&nbsp;|&nbsp; 🛡️ Cybersecurity · 🤖 AI · 🔌 Embedded Systems</h3>
+&nbsp; 🛡️ Cybersecurity · 🤖 AI · 🔌 Embedded Systems</h3>
 
 <p align="center">
   <a href="https://github.com/foued-saidi">
@@ -36,15 +36,15 @@
 <table>
   <tr>
     <td><b>🛡️ Cybersecurity</b></td>
-    <td>Linux · Bash · Kali</td>
+    <td> Kali Linux, Bash, Wireshark, Nmap</td>
   </tr>
   <tr>
     <td><b>🤖 AI / ML</b></td>
-    <td>Python · PyTorch · Hugging Face</td>
+    <td>Python, PyTorch, Hugging Face, LLMs</td>
   </tr>
   <tr>
     <td><b>🔌 Embedded & Low-level</b></td>
-    <td>C · C++ · Arduino · Raspberry Pi</td>
+    <td>C, C++, Raspberry Pi, ESP32</td>
   </tr>
   <tr>
     <td><b>⚙️ Tooling</b></td>
