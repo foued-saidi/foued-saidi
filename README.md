@@ -2,7 +2,8 @@
 
 <hr>
 
-<h3 align="center">💻 Computer Engineering Student @ ENIS &nbsp;|&nbsp; 🛡️ Cybersecurity · 🤖 AI · 🔌 Embedded Systems</h3>
+<h3 align="center">💻 Computer Engineering Student @ ENIS <br>
+&nbsp;|&nbsp; 🛡️ Cybersecurity · 🤖 AI · 🔌 Embedded Systems</h3>
 
 <p align="center">
   <a href="https://github.com/foued-saidi">
