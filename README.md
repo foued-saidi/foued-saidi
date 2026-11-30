@@ -1,87 +1,52 @@
-# Foued Saidi
+<h1 align="center">Hi 👋, I'm Foued Saidi</h1>
 
-Computer Engineering Student at ENIS (Sfax, Tunisia)
+<hr>
 
-Focused on Cybersecurity, Artificial Intelligence, and Embedded Systems with a strong interest in building secure, intelligent, and scalable solutions.
+<h3 align="center">💻 Computer Engineering Student @ ENIS &nbsp;|&nbsp; 🛡️ Cybersecurity · 🤖 AI · 🔌 Embedded Systems</h3>
 
----
+<p align="center">
+  <a href="https://github.com/foued-saidi">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Cybersecurity+%7C+AI+%7C+Embedded+Systems;Securing+the+edge+with+intelligent+systems" alt="Typing SVG" />
+  </a>
+</p>
 
-## About Me
+<hr>
 
-- Computer Engineering student at ENIS
-- Interested in offensive and defensive cybersecurity
-- Passionate about AI applications in security and threat detection
-- Exploring embedded systems, IoT security, and edge computing
-- Continuously learning and building projects that combine software, security, and intelligent systems
+## 🧠 About Me
 
----
+- 🎓 Computer Engineering student at **ENIS**, Sfax 🇹🇳
+- 🛡️ Focus: **offensive & defensive security**, intrusion detection, SOC automation
+- 🤖 Applying **machine learning & LLMs** to threat detection and log analysis
+- 🔌 Interested in **embedded & IoT security**: firmware, low-level systems, edge AI
 
-## Areas of Interest
+<hr>
 
-- Cybersecurity
-- Artificial Intelligence & Machine Learning
-- Embedded Systems
-- IoT Security
-- Cloud & DevSecOps
-- Software Engineering
+## 🌐 Connect with me
 
----
+<p>
+  <a href="https://linkedin.com/in/foued-saidi"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:foued.saidi@enis.tn"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-## Technical Skills
+<hr>
 
-### Programming Languages
-- Python
-- Java
-- C
-- C++
+## 🛠️ Tech Stack
 
-### Cybersecurity
-- Linux
-- Kali Linux
-- Bash Scripting
-- Network Security
-- Security Monitoring
-
-### AI & Machine Learning
-- PyTorch
-- Hugging Face
-- Data Analysis
-- Deep Learning
-
-### Development Tools
-- Git
-- GitHub
-- Docker
-- VS Code
-
----
-
-## Featured Projects
-
-### SmartCRM
-Customer Relationship Management platform designed to streamline client management, communication tracking, and business operations.
-
-### AI Threat Detection
-Machine learning-based approach for analysing logs and identifying suspicious activities in security environments.
-
-### Embedded & IoT Security Lab
-Experiments involving low-level systems, device security, and embedded development platforms.
-
----
-
-## Education
-
-**National Engineering School of Sfax (ENIS)**  
-Computer Engineering
-
----
-
-## Connect With Me
-
-- GitHub: https://github.com/foued-saidi
-- LinkedIn: https://linkedin.com/in/foued-saidi
-- Email: foued.saidi@enis.tn
-
----
-
-> “Securing intelligent systems from the cloud to the edge.”
+<table>
+  <tr>
+    <td><b>🛡️ Cybersecurity</b></td>
+    <td>Linux · Bash · Kali</td>
+  </tr>
+  <tr>
+    <td><b>🤖 AI / ML</b></td>
+    <td>Python · PyTorch · Hugging Face</td>
+  </tr>
+  <tr>
+    <td><b>🔌 Embedded & Low-level</b></td>
+    <td>C · C++ · Arduino · Raspberry Pi</td>
+  </tr>
+  <tr>
+    <td><b>⚙️ Tooling</b></td>
+    <td>Git · GitHub · Docker</td>
+  </tr>
+</table>
